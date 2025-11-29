@@ -1,0 +1,345 @@
+{
+  "orders": [
+    {
+      "id": 1,
+      "customerName": "John Doe",
+      "items": [
+        {
+          "name": "Burger",
+          "quantity": 2,
+          "price": 250
+        },
+        {
+          "name": "Fries",
+          "quantity": 1,
+          "price": 250
+        }
+      ],
+      "totalAmount": 750,
+      "status": "pending",
+      "createdAt": "2025-10-05T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "customerName": "Jane Smith",
+      "items": [
+        {
+          "name": "Pizza",
+          "quantity": 1,
+          "price": 350
+        },
+        {
+          "name": "Soda",
+          "quantity": 2,
+          "price": 80
+        }
+      ],
+      "totalAmount": 510,
+      "status": "completed",
+      "createdAt": "2025-10-05T11:15:00Z"
+    },
+    {
+      "id": 3,
+      "customerName": "Sarah Wilson",
+      "items": [
+        {
+          "name": "Grilled Chicken",
+          "quantity": 1,
+          "price": 350
+        },
+        {
+          "name": "Caesar Salad",
+          "quantity": 1,
+          "price": 275
+        },
+        {
+          "name": "Iced Tea",
+          "quantity": 2,
+          "price": 120
+        }
+      ],
+      "totalAmount": 865,
+      "status": "in-progress",
+      "createdAt": "2025-10-12T12:30:00Z"
+    },
+    {
+      "id": 4,
+      "customerName": "Michael Brown",
+      "items": [
+        {
+          "name": "Steak",
+          "quantity": 2,
+          "price": 450
+        },
+        {
+          "name": "Wine",
+          "quantity": 1,
+          "price": 250
+        }
+      ],
+      "totalAmount": 1150,
+      "status": "completed",
+      "createdAt": "2025-10-12T13:45:00Z"
+    }
+  ],
+  "menu": [
+    {
+      "id": 1,
+      "name": "Burger",
+      "category": "Main Course",
+      "price": 250,
+      "description": "Juicy beef burger with lettuce and tomato",
+      "available": true
+    },
+    {
+      "id": 2,
+      "name": "Pizza",
+      "category": "Main Course",
+      "price": 350,
+      "description": "Classic margherita pizza",
+      "available": true
+    },
+    {
+      "id": 3,
+      "name": "Fries",
+      "category": "Sides",
+      "price": 250,
+      "description": "Crispy golden fries",
+      "available": true
+    },
+    {
+      "id": 4,
+      "name": "Soda",
+      "category": "Beverages",
+      "price": 80,
+      "description": "Refreshing soft drink",
+      "available": true
+    },
+    {
+      "id": 5,
+      "name": "Grilled Chicken",
+      "category": "Main Course",
+      "price": 350,
+      "description": "Tender grilled chicken breast with herbs",
+      "available": true
+    },
+    {
+      "id": 6,
+      "name": "Caesar Salad",
+      "category": "Appetizers",
+      "price": 275,
+      "description": "Fresh romaine lettuce with Caesar dressing",
+      "available": false
+    },
+    {
+      "id": 7,
+      "name": "Pasta Carbonara",
+      "category": "Main Course",
+      "price": 350,
+      "description": "Creamy pasta with bacon and parmesan",
+      "available": true
+    },
+    {
+      "id": 8,
+      "name": "Fish and Chips",
+      "category": "Main Course",
+      "price": 400,
+      "description": "Crispy battered fish with chips",
+      "available": true
+    },
+    {
+      "id": 9,
+      "name": "Onion Rings",
+      "category": "Sides",
+      "price": 200,
+      "description": "Crispy golden onion rings",
+      "available": false
+    },
+    {
+      "id": 10,
+      "name": "Garlic Bread",
+      "category": "Sides",
+      "price": 150,
+      "description": "Toasted bread with garlic butter",
+      "available": true
+    },
+    {
+      "id": 11,
+      "name": "Chocolate Cake",
+      "category": "Desserts",
+      "price": 250,
+      "description": "Rich chocolate layer cake",
+      "available": true
+    },
+    {
+      "id": 12,
+      "name": "Ice Cream Sundae",
+      "category": "Desserts",
+      "price": 150,
+      "description": "Vanilla ice cream with toppings",
+      "available": true
+    },
+    {
+      "id": 13,
+      "name": "Coffee",
+      "category": "Beverages",
+      "price": 100,
+      "description": "Freshly brewed coffee",
+      "available": true
+    },
+    {
+      "id": 14,
+      "name": "Iced Tea",
+      "category": "Beverages",
+      "price": 120,
+      "description": "Refreshing iced tea",
+      "available": true
+    },
+    {
+      "id": 15,
+      "name": "Milkshake",
+      "category": "Beverages",
+      "price": 200,
+      "description": "Creamy vanilla milkshake",
+      "available": true
+    },
+    {
+      "id": 16,
+      "name": "Steak",
+      "category": "Main Course",
+      "price": 450,
+      "description": "Premium ribeye steak cooked to perfection",
+      "available": true
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "table": 3
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "table": 5
+    }
+  ],
+  "tables": [
+    {
+      "id": 1,
+      "number": 1,
+      "capacity": 4,
+      "status": "available"
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "capacity": 2,
+      "status": "occupied"
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "capacity": 6,
+      "status": "available"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "capacity": 4,
+      "status": "reserved"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "capacity": 2,
+      "status": "available"
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "capacity": 8,
+      "status": "occupied"
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "capacity": 4,
+      "status": "available"
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "capacity": 2,
+      "status": "reserved"
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1,
+      "customerName": "John Doe",
+      "customerId": 1,
+      "tableNumber": 4,
+      "date": "2025-10-06",
+      "time": "19:00",
+      "partySize": 4,
+      "status": "confirmed",
+      "specialRequests": "Window seat preferred"
+    },
+    {
+      "id": 2,
+      "customerName": "Jane Smith",
+      "customerId": 2,
+      "tableNumber": 8,
+      "date": "2025-10-06",
+      "time": "20:30",
+      "partySize": 2,
+      "status": "confirmed",
+      "specialRequests": ""
+    },
+    {
+      "id": 3,
+      "customerName": "Bob Johnson",
+      "customerId": 4,
+      "tableNumber": 12,
+      "date": "2025-10-07",
+      "time": "18:00",
+      "partySize": 8,
+      "status": "pending",
+      "specialRequests": "Birthday celebration"
+    },
+    {
+      "id": 4,
+      "customerName": "Sarah Wilson",
+      "customerId": 5,
+      "tableNumber": 6,
+      "date": "2025-10-12",
+      "time": "19:30",
+      "partySize": 6,
+      "status": "confirmed",
+      "specialRequests": "Allergic to nuts"
+    },
+    {
+      "id": 5,
+      "customerName": "Michael Brown",
+      "customerId": 6,
+      "tableNumber": 3,
+      "date": "2025-10-12",
+      "time": "20:00",
+      "partySize": 2,
+      "status": "cancelled",
+      "specialRequests": ""
+    },
+    {
+      "id": 6,
+      "customerName": "Emily Davis",
+      "customerId": 7,
+      "tableNumber": 10,
+      "date": "2025-10-13",
+      "time": "18:30",
+      "partySize": 4,
+      "status": "pending",
+      "specialRequests": "High chair needed"
+    }
+  ]
+}
